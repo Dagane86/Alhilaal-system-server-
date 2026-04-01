@@ -340,6 +340,12 @@ app.delete('/api/students/:id', async (req, res) => {
   }
 });
 
+app.get("/api/"  , (req, res) => {
+  res.status(200).json({message :"welcom to  the api its work correctrly "})
+})
+
+
+
 // ==========================================
 // 4. CLASSES
 // ==========================================
